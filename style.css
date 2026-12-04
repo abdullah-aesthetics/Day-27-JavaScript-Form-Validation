@@ -1,0 +1,124 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 1.5rem;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1d2635;
+    background-color: #eef3f1;
+}
+
+.card {
+    width: 100%;
+    max-width: 440px;
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(14, 47, 42, 0.12);
+}
+
+h1 {
+    margin: 0 0 0.25rem;
+    font-size: 1.6rem;
+    color: #0e2f2a;
+}
+
+.intro {
+    margin: 0 0 1.5rem;
+    color: #5d6a78;
+    font-size: 0.95rem;
+}
+
+.field {
+    margin-bottom: 1.1rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+input {
+    width: 100%;
+    padding: 0.7rem 0.85rem;
+    font-family: inherit;
+    font-size: 1rem;
+    border: 2px solid #d5dfdb;
+    border-radius: 8px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2dc687;
+    box-shadow: 0 0 0 3px rgba(45, 198, 135, 0.25);
+}
+
+/* JavaScript sets aria-invalid="true" on a field that failed validation */
+input[aria-invalid="true"] {
+    border-color: #d64545;
+}
+
+input[aria-invalid="true"]:focus {
+    box-shadow: 0 0 0 3px rgba(214, 69, 69, 0.2);
+}
+
+.error {
+    min-height: 1.2rem;
+    margin: 0.3rem 0 0;
+    font-size: 0.85rem;
+    color: #c53030;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 0.85rem;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #ffffff;
+    background: linear-gradient(90deg, #29b780, #31d98e);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.submit-button:hover {
+    transform: translateY(-2px);
+}
+
+.submit-button:focus-visible {
+    outline: 3px solid #0e2f2a;
+    outline-offset: 2px;
+}
+
+#form-message {
+    margin: 1rem 0 0;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+/* JavaScript adds one of these classes to the message */
+#form-message.message-success {
+    padding: 0.8rem 1rem;
+    color: #17564c;
+    background-color: #e9f7f2;
+    border: 1px solid #2dc687;
+}
+
+#form-message.message-error {
+    padding: 0.8rem 1rem;
+    color: #9b2c2c;
+    background-color: #fdeeee;
+    border: 1px solid #d64545;
+}

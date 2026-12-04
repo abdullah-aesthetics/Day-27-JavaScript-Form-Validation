@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form with Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="card">
+
+        <h1>Create an Account</h1>
+        <p class="intro">Fill in the form below. This is a practice form, nothing is sent or stored.</p>
+
+        <!-- novalidate turns off the browser's own checks, so our JavaScript validation does the work -->
+        <form id="registration-form" novalidate>
+
+            <div class="field">
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name" name="fullName" autocomplete="name" aria-describedby="full-name-error">
+                <p class="error" id="full-name-error"></p>
+            </div>
+
+            <div class="field">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error">
+                <p class="error" id="email-error"></p>
+            </div>
+
+            <div class="field">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" autocomplete="new-password" aria-describedby="password-error">
+                <p class="error" id="password-error"></p>
+            </div>
+
+            <div class="field">
+                <label for="confirm-password">Confirm Password</label>
+                <input type="password" id="confirm-password" name="confirmPassword" autocomplete="new-password" aria-describedby="confirm-password-error">
+                <p class="error" id="confirm-password-error"></p>
+            </div>
+
+            <button type="submit" class="submit-button">Register</button>
+
+            <!-- Messages for the whole form (role="status" lets screen readers announce changes) -->
+            <p id="form-message" role="status"></p>
+
+        </form>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
